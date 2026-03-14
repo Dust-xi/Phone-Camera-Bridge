@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">手机摄像头桥接</string>
+    <string name="background_mode">后台服务模式</string>
+    <string name="foreground_mode">前台预览模式</string>
+    <string name="connect">连接</string>
+    <string name="disconnect">断开</string>
+    <string name="switch_camera">切换摄像头</string>
+    <string name="server_ip_hint">电脑 IP 地址</string>
+    <string name="port_hint">端口</string>
+    <string name="status_waiting">等待连接</string>
+    <string name="status_connecting">正在连接...</string>
+    <string name="status_connected">已连接</string>
+    <string name="status_disconnected">已断开</string>
+</resources>
